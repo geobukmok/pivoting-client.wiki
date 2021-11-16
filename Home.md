@@ -1,7 +1,14 @@
 # Ground Rule
 
 
+
 ## Branch Name
+
+- 메인/개발 브랜치
+
+`master`, `dev`
+
+- 기능 구현 브랜치
 
 `feature/[기능이름]`
 

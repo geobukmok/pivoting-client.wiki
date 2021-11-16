@@ -23,6 +23,7 @@
 | Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |   |
 | Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |   |
 | Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |   |
+| Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |   |
 
 
 ## Variable Naming

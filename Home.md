@@ -16,6 +16,13 @@
 
 `[#18] chore: 테스트테스트`
 
+| 기능                   | type    | Description | 비고 |   |
+|------------------------|---------|-------------|------|---|
+| Style / Mark up        | style:  |             |      |   |
+| Bug Fix                | fix:    |             |      |   |
+| Build / Package Update | chore:  |             |      |   |
+
+
 ## Variable Naming
 
 - 객체 리터럴 네이밍은

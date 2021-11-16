@@ -18,9 +18,11 @@
 
 | 기능                   | type    | Description | 비고 |   |
 |------------------------|---------|-------------|------|---|
-| Style / Mark up        | style:  |             |      |   |
-| Bug Fix                | fix:    |             |      |   |
-| Build / Package Update | chore:  |             |      |   |
+| Style / Mark up        | style:  |  퍼블리싱 작업           |      |   |
+| Bug Fix                | fix:    |  버그, 오류 수정 |      |   |
+| Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |   |
+| Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |   |
+| Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |   |
 
 
 ## Variable Naming

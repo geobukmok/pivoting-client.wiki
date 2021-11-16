@@ -14,16 +14,16 @@
 
 ## Commit Name
 
-`[#18] chore: 테스트테스트`
+> `[#18] chore: 배고파요 으앙`
 
-| 기능                   | type    | Description | 비고 |   |
+| 기능                   | type    | Description | 비고 | 
 |------------------------|---------|-------------|------|---|
-| Style / Mark up        | style:  |  퍼블리싱 작업           |      |   |
-| Bug Fix                | fix:    |  버그, 오류 수정 |      |   |
-| Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |   |
-| New Feature | feat:  |    코드 레벨에서의 새로운 기능 추가         |      |   |
-| Documentation | docs:  |    문서 수정         |      |   |
-| Test | test:  |   테스트 코드 관련 작업        |      |   |
+| Style / Mark up        | style:  |  퍼블리싱 작업           |      |
+| Bug Fix                | fix:    |  버그, 오류 수정 |      |
+| Build / Package Update | chore:  |    기능을 추가하지 않고 기존 코드 개선         |      |
+| New Feature | feat:  |    코드 레벨에서의 새로운 기능 추가         |      |  
+| Documentation | docs:  |    문서 수정         |      |  
+| Test | test:  |   테스트 코드 관련 작업        |      |   
 
 
 ## Variable Naming
